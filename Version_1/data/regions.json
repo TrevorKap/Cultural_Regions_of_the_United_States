@@ -1,0 +1,150 @@
+{
+  "1": {
+    "name": "New England",
+    "family": "Northeast"
+  },
+  "2": {
+    "name": "Upstate NY",
+    "family": "Northeast"
+  },
+  "3": {
+    "name": "NYC Metro",
+    "family": "Northeast"
+  },
+  "4": {
+    "name": "Mid-Atlantic",
+    "family": "Northeast"
+  },
+  "5": {
+    "name": "Upper Appalachia",
+    "family": "Northeast"
+  },
+  "6": {
+    "name": "Chesapeake",
+    "family": "Northeast"
+  },
+  "7": {
+    "name": "Upper Midwest",
+    "family": "Midwest"
+  },
+  "8": {
+    "name": "Lower Midwest",
+    "family": "Midwest"
+  },
+  "9": {
+    "name": "Great Lakes",
+    "family": "Midwest"
+  },
+  "10": {
+    "name": "Ohio River Valley",
+    "family": "Midwest"
+  },
+  "11": {
+    "name": "Northwoods",
+    "family": "Midwest"
+  },
+  "12": {
+    "name": "Mid-Atlantic South",
+    "family": "The South"
+  },
+  "13": {
+    "name": "Lower Appalachia",
+    "family": "The South"
+  },
+  "14": {
+    "name": "Upland South",
+    "family": "The South"
+  },
+  "15": {
+    "name": "Deep South",
+    "family": "The South"
+  },
+  "16": {
+    "name": "The Ozarks",
+    "family": "The South"
+  },
+  "17": {
+    "name": "Cajun / Acadiana",
+    "family": "The South"
+  },
+  "18": {
+    "name": "Gulf Coast",
+    "family": "The South"
+  },
+  "19": {
+    "name": "Central Florida",
+    "family": "The South"
+  },
+  "20": {
+    "name": "Texas Heartland",
+    "family": "The South"
+  },
+  "21": {
+    "name": "Rio Grande",
+    "family": "The South"
+  },
+  "22": {
+    "name": "South Florida",
+    "family": "Caribbean U.S."
+  },
+  "23": {
+    "name": "Puerto Rico",
+    "family": "Caribbean U.S."
+  },
+  "24": {
+    "name": "Northern Great Plains",
+    "family": "Frontier"
+  },
+  "25": {
+    "name": "Southern Great Plains",
+    "family": "Frontier"
+  },
+  "26": {
+    "name": "Rocky Mountains",
+    "family": "Frontier"
+  },
+  "27": {
+    "name": "Southwest",
+    "family": "Frontier"
+  },
+  "28": {
+    "name": "Great Basin",
+    "family": "Frontier"
+  },
+  "29": {
+    "name": "Columbia Plateau",
+    "family": "Frontier"
+  },
+  "30": {
+    "name": "Cascadia",
+    "family": "Pacific"
+  },
+  "31": {
+    "name": "NorCal",
+    "family": "Pacific"
+  },
+  "32": {
+    "name": "SoCal",
+    "family": "Pacific"
+  },
+  "33": {
+    "name": "Bay Area",
+    "family": "Pacific"
+  },
+  "34": {
+    "name": "Central Valley",
+    "family": "Pacific"
+  },
+  "35": {
+    "name": "Hawaii",
+    "family": "Pacific"
+  },
+  "36": {
+    "name": "Alaska",
+    "family": "Pacific"
+  },
+  "37": {
+    "name": "Lowcountry",
+    "family": "The South"
+  }
+}

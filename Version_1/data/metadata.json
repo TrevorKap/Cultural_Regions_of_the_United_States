@@ -1,0 +1,15 @@
+{
+  "title": "Cultural Regions of the United States, Version 1",
+  "author": "Trevor Kapuvari",
+  "regions": 37,
+  "counties": 3220,
+  "unit": "US county (FIPS)",
+  "geometry": "US Census county boundaries via us-atlas (counties-10m)",
+  "projection": "Albers equal-area with Alaska, Hawaii and Puerto Rico insets (d3-composite-projections geoAlbersUsaTerritories)",
+  "method": "Regions adapted from several popular cultural-region maps, compared where they agree and disagree, then settled one county at a time. Edges are approximate.",
+  "files": {
+    "maps": "index.html (map with legend), bold.html (map with legend and city labels), linkedin.html (4:5 layout for social)",
+    "exports": "TIFF 300 DPI, JPEG, and LinkedIn JPEG",
+    "data": "counties.csv (county to region), regions.json (region id to name and family)"
+  }
+}
